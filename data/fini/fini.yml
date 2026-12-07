@@ -1,0 +1,9 @@
+name: "Fini"
+description: "AI support agent that answers tickets and performs actions in connected tools."
+source_url: "https://usefini.com/"
+category: "Customer Support Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/usefini.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Fini\n\n## Links\n\n- Website: <https://usefini.com/>\n"
+updated_at: "2026-12-07 17:26"

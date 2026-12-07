@@ -1,0 +1,10 @@
+name: "v0"
+description: "Agent for generating and iterating on web interfaces and apps from prompts, with code export and deployment."
+source_url: "https://v0.app/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/v0.app.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Vercel\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://v0.app/>\n"
+updated_at: "2026-12-07 17:26"

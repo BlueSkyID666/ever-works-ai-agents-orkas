@@ -1,0 +1,9 @@
+name: "Maven AGI"
+description: "AI agents that resolve customer support issues and take actions in business systems."
+source_url: "https://www.mavenagi.com/"
+category: "Customer Support Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mavenagi.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Maven AGI\n\n## Links\n\n- Website: <https://www.mavenagi.com/>\n"
+updated_at: "2026-12-07 17:26"

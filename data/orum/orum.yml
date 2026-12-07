@@ -1,0 +1,9 @@
+name: "Orum"
+description: "Calling platform with AI dialing and agents that qualify leads over the phone."
+source_url: "https://www.orum.com/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.orum.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Orum\n\n## Links\n\n- Website: <https://www.orum.com/>\n"
+updated_at: "2026-12-07 17:26"

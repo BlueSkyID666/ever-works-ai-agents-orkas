@@ -1,0 +1,10 @@
+name: "Felo"
+description: "AI search and research agent that gathers sources and produces structured answers and slides."
+source_url: "https://felo.ai/"
+category: "Research Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/felo.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Felo\n\n## Links\n\n- Website: <https://felo.ai/>\n"
+updated_at: "2026-12-07 17:26"

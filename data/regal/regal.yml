@@ -1,0 +1,9 @@
+name: "Regal"
+description: "Platform with AI phone agents for customer engagement and support."
+source_url: "https://www.regal.ai/"
+category: "Customer Support Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.regal.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Regal\n\n## Links\n\n- Website: <https://www.regal.ai/>\n"
+updated_at: "2026-12-07 17:26"

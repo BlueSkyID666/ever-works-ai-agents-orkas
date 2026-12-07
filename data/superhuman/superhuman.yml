@@ -1,0 +1,9 @@
+name: "Superhuman"
+description: "Email app with AI that drafts replies, triages mail and schedules follow-ups."
+source_url: "https://superhuman.com/"
+category: "Personal & Productivity Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/superhuman.com.ico"
+markdown: "## Details\n\n- Runs on: Web app, Desktop\n- Maker: Superhuman\n\n## Links\n\n- Website: <https://superhuman.com/>\n"
+updated_at: "2026-12-07 17:26"

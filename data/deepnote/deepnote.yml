@@ -1,0 +1,9 @@
+name: "Deepnote"
+description: "Collaborative notebook for exploring data with Python and SQL and sharing insights with a team."
+source_url: "https://deepnote.com/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/deepnote.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Deepnote\n\n## Links\n\n- Website: <https://deepnote.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Prophet Security"
+description: "Agentic AI SOC platform that triages and investigates alerts."
+source_url: "https://www.prophetsecurity.ai/"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.prophetsecurity.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Prophet Security\n\n## Links\n\n- Website: <https://www.prophetsecurity.ai/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "CrowdStrike Charlotte AI"
+description: "Agentic security analyst in the CrowdStrike platform that triages detections and assists response."
+source_url: "https://www.crowdstrike.com/en-us/platform/charlotte-ai/"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.crowdstrike.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: CrowdStrike\n\n## Links\n\n- Website: <https://www.crowdstrike.com/en-us/platform/charlotte-ai/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Perplexity"
+description: "Answer engine with a research mode that runs many searches and compiles a sourced report."
+source_url: "https://www.perplexity.ai/"
+category: "Research Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.perplexity.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Perplexity AI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.perplexity.ai/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Artisan"
+description: "AI employee named Ava that researches leads and sends outbound sequences for sales teams."
+source_url: "https://www.artisan.co/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.artisan.co.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Artisan\n\n## Links\n\n- Website: <https://www.artisan.co/>\n"
+updated_at: "2026-12-07 17:26"

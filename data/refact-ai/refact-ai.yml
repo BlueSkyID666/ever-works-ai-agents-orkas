@@ -1,0 +1,10 @@
+name: "Refact.ai"
+description: "Autonomous programming agent for IDEs that plans, edits, tests and debugs, with a self-hosted option."
+source_url: "https://refact.ai/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/refact.ai.ico"
+markdown: "## Details\n\n- Runs on: IDE extension\n- Maker: Refact.ai\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://refact.ai/>\n- Repository: <https://github.com/smallcloudai/refact>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:26"

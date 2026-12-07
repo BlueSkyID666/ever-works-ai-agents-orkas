@@ -1,0 +1,10 @@
+name: "K8sGPT"
+description: "Open-source tool that scans Kubernetes clusters, finds problems and explains them with AI."
+source_url: "https://k8sgpt.ai/"
+category: "Workflow & Operations Agents"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/k8sgpt.ai.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: K8sGPT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://k8sgpt.ai/>\n- Repository: <https://github.com/k8sgpt-ai/k8sgpt>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Glean"
+description: "Work assistant and agents that search company knowledge and carry out tasks across apps."
+source_url: "https://www.glean.com/"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.glean.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Glean\n\n## Links\n\n- Website: <https://www.glean.com/>\n"
+updated_at: "2026-12-07 17:26"

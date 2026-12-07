@@ -1,0 +1,20 @@
+- id: coding-agents
+  name: "Coding Agents"
+- id: research-agents
+  name: "Research Agents"
+- id: browser-and-computer-use-agents
+  name: "Browser & Computer-Use Agents"
+- id: sales-agents
+  name: "Sales Agents"
+- id: marketing-agents
+  name: "Marketing Agents"
+- id: customer-support-agents
+  name: "Customer Support Agents"
+- id: personal-and-productivity-agents
+  name: "Personal & Productivity Agents"
+- id: data-and-analytics-agents
+  name: "Data & Analytics Agents"
+- id: workflow-and-operations-agents
+  name: "Workflow & Operations Agents"
+- id: open-source-agents
+  name: "Open-Source Agents"

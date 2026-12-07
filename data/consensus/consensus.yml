@@ -1,0 +1,10 @@
+name: "Consensus"
+description: "Academic search engine and research agent that summarizes findings across peer-reviewed papers."
+source_url: "https://consensus.app/"
+category: "Research Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/consensus.app.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Consensus\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://consensus.app/>\n"
+updated_at: "2026-12-07 17:26"

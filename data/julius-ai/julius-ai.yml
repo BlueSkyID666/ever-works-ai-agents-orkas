@@ -1,0 +1,10 @@
+name: "Julius AI"
+description: "Data analysis agent that cleans data, runs analyses, builds charts and writes code from chat."
+source_url: "https://julius.ai/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/julius.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Julius\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://julius.ai/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "CodeRabbit"
+description: "AI code review agent that reviews pull requests, leaves line comments and answers follow-up questions."
+source_url: "https://www.coderabbit.ai/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.coderabbit.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app, IDE extension\n- Maker: CodeRabbit\n\n## Links\n\n- Website: <https://www.coderabbit.ai/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Traversal"
+description: "AI agents that investigate production incidents and find root causes."
+source_url: "https://traversal.com/"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/traversal.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Traversal\n\n## Links\n\n- Website: <https://traversal.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Amazon Q Developer"
+description: "AWS coding assistant with agents that implement features, write tests, document code and upgrade language versions."
+source_url: "https://aws.amazon.com/q/developer/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Details\n\n- Runs on: IDE extension, CLI\n- Maker: Amazon Web Services\n\n## Links\n\n- Website: <https://aws.amazon.com/q/developer/>\n"
+updated_at: "2026-12-07 17:26"

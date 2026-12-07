@@ -1,0 +1,10 @@
+name: "Moveworks"
+description: "Employee-support agent platform that resolves IT and HR requests across company systems."
+source_url: "https://www.moveworks.com/"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.moveworks.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Moveworks\n\n## Links\n\n- Website: <https://www.moveworks.com/>\n"
+updated_at: "2026-12-07 17:26"

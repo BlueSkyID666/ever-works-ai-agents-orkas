@@ -1,0 +1,9 @@
+name: "Graphite"
+description: "Code review platform for stacked pull requests with an AI reviewer agent."
+source_url: "https://graphite.com/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/graphite.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Graphite\n\n## Links\n\n- Website: <https://graphite.com/>\n"
+updated_at: "2026-12-07 17:26"

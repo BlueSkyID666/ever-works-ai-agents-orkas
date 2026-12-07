@@ -1,0 +1,10 @@
+name: "Parloa"
+description: "Platform for building and running AI voice agents for customer service."
+source_url: "https://www.parloa.com/"
+category: "Customer Support Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.parloa.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Parloa\n\n## Links\n\n- Website: <https://www.parloa.com/>\n"
+updated_at: "2026-12-07 17:26"

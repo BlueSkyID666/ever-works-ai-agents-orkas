@@ -1,0 +1,10 @@
+name: "Self-Operating Computer"
+description: "Framework that lets a multimodal model look at the screen and use mouse and keyboard to complete objectives."
+source_url: "https://github.com/OthersideAI/self-operating-computer"
+category: "Browser & Computer-Use Agents"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: OthersideAI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/OthersideAI/self-operating-computer>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

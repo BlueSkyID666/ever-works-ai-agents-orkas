@@ -1,0 +1,10 @@
+name: "OpenHands"
+description: "Open-source platform of software development agents that write code, run commands and browse the web in a sandbox."
+source_url: "https://openhands.dev/"
+category: "Coding Agents"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/openhands.dev.ico"
+markdown: "## Details\n\n- Runs on: Web app, CLI\n- Maker: OpenHands\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openhands.dev/>\n- Repository: <https://github.com/OpenHands/OpenHands>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

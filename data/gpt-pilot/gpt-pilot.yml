@@ -1,0 +1,9 @@
+name: "GPT Pilot"
+description: "Open-source developer agent that builds an application step by step with a team of specialized roles."
+source_url: "https://github.com/Pythagora-io/gpt-pilot"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: Pythagora\n\n## Links\n\n- Website: <https://github.com/Pythagora-io/gpt-pilot>\n"
+updated_at: "2026-12-07 17:26"

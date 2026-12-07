@@ -1,0 +1,10 @@
+name: "Gong"
+description: "Revenue intelligence platform with AI agents that analyze sales calls and assist deals."
+source_url: "https://www.gong.io/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gong.io.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Gong\n\n## Links\n\n- Website: <https://www.gong.io/>\n"
+updated_at: "2026-12-07 17:26"

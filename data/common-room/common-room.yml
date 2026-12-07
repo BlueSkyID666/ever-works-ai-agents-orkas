@@ -1,0 +1,9 @@
+name: "Common Room"
+description: "Signals platform with AI agents that research prospects and prepare outreach."
+source_url: "https://www.commonroom.io/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.commonroom.io.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Common Room\n\n## Links\n\n- Website: <https://www.commonroom.io/>\n"
+updated_at: "2026-12-07 17:26"

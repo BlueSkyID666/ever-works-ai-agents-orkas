@@ -1,0 +1,9 @@
+name: "Greptile"
+description: "Code review agent that indexes a whole repository to comment on pull requests with codebase context."
+source_url: "https://www.greptile.com/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.greptile.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Greptile\n\n## Links\n\n- Website: <https://www.greptile.com/>\n"
+updated_at: "2026-12-07 17:26"

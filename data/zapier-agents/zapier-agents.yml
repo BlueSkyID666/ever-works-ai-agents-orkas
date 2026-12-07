@@ -1,0 +1,9 @@
+name: "Zapier Agents"
+description: "Agents that work across thousands of connected apps to carry out tasks on triggers or demand."
+source_url: "https://zapier.com/agents"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/zapier.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Zapier\n\n## Links\n\n- Website: <https://zapier.com/agents>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "ThoughtSpot"
+description: "Analytics platform with AI agents that answer data questions and surface insights."
+source_url: "https://www.thoughtspot.com/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.thoughtspot.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: ThoughtSpot\n\n## Links\n\n- Website: <https://www.thoughtspot.com/>\n"
+updated_at: "2026-12-07 17:26"

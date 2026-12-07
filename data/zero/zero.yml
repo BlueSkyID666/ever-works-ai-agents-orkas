@@ -1,0 +1,10 @@
+name: "Zero"
+description: "Open-source email client with AI features for organizing and replying to mail."
+source_url: "https://0.email/"
+category: "Personal & Productivity Agents"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/0.email.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Zero\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://0.email/>\n- Repository: <https://github.com/Mail-0/Zero>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

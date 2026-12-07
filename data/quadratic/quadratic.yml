@@ -1,0 +1,9 @@
+name: "Quadratic"
+description: "Agent workspace that pulls data, analyzes it and writes it up across spreadsheets, docs and slides while the user edits the same file."
+source_url: "https://www.quadratichq.com/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.quadratichq.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Quadratic\n\n## Links\n\n- Website: <https://www.quadratichq.com/>\n"
+updated_at: "2026-12-07 17:26"

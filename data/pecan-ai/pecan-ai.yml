@@ -1,0 +1,9 @@
+name: "Pecan AI"
+description: "Predictive analytics platform that builds models from business data."
+source_url: "https://www.pecan.ai/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pecan.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Pecan\n\n## Links\n\n- Website: <https://www.pecan.ai/>\n"
+updated_at: "2026-12-07 17:26"

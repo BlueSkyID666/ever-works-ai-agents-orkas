@@ -1,0 +1,10 @@
+name: "Tellius"
+description: "Enterprise AI agents that do recurring analytics work such as business reviews, audits, month-end close and supplier claims."
+source_url: "https://www.tellius.com/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tellius.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Tellius\n\n## Links\n\n- Website: <https://www.tellius.com/>\n"
+updated_at: "2026-12-07 17:26"

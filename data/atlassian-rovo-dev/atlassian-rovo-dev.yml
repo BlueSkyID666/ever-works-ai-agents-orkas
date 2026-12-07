@@ -1,0 +1,10 @@
+name: "Atlassian Rovo Dev"
+description: "Coding agents integrated with Jira and Bitbucket that plan work and generate code and reviews."
+source_url: "https://www.atlassian.com/software/rovo-dev"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.atlassian.com.ico"
+markdown: "## Details\n\n- Runs on: Web app, CLI, IDE extension\n- Maker: Atlassian\n\n## Links\n\n- Website: <https://www.atlassian.com/software/rovo-dev>\n"
+updated_at: "2026-12-07 17:26"

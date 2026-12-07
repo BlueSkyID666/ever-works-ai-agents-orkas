@@ -1,0 +1,9 @@
+name: "Lorikeet"
+description: "AI support agent that resolves complex customer requests across email, chat and phone."
+source_url: "https://www.lorikeetcx.ai/"
+category: "Customer Support Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lorikeetcx.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Lorikeet\n\n## Links\n\n- Website: <https://www.lorikeetcx.ai/>\n"
+updated_at: "2026-12-07 17:26"

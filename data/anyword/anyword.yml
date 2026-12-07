@@ -1,0 +1,9 @@
+name: "Anyword"
+description: "Copywriting tool that predicts and improves copy performance using A/B test data, usable on its own or inside Claude, ChatGPT, Gemini and Copilot."
+source_url: "https://anyword.com/"
+category: "Marketing Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/anyword.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Anyword\n\n## Links\n\n- Website: <https://anyword.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Sigma"
+description: "Platform where teams build AI apps, dashboards and agents over governed warehouse data, working through chat, a spreadsheet, SQL or Python."
+source_url: "https://www.sigmacomputing.com/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sigmacomputing.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Sigma Computing\n\n## Links\n\n- Website: <https://www.sigmacomputing.com/>\n"
+updated_at: "2026-12-07 17:26"

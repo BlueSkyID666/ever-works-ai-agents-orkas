@@ -1,0 +1,9 @@
+name: "Mito"
+description: "AI tool for Jupyter notebooks with a Jupyter agent, SQL and database connections, and Streamlit apps for analysis and automation."
+source_url: "https://www.trymito.io/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.trymito.io.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Mito\n\n## Links\n\n- Website: <https://www.trymito.io/>\n"
+updated_at: "2026-12-07 17:26"

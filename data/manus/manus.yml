@@ -1,0 +1,9 @@
+name: "Manus"
+description: "General AI agent that carries out tasks such as research, data work and building websites in a cloud computer."
+source_url: "https://manus.im/"
+category: "Personal & Productivity Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/manus.im.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Manus\n\n## Links\n\n- Website: <https://manus.im/>\n"
+updated_at: "2026-12-07 17:26"

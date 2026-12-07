@@ -1,0 +1,9 @@
+name: "Bito"
+description: "Model router for coding agents such as Claude Code, Cursor and Codex that picks a model for each request to reduce agent costs."
+source_url: "https://bito.ai/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/bito.ai.ico"
+markdown: "## Details\n\n- Runs on: IDE extension, Web app\n- Maker: Bito\n\n## Links\n\n- Website: <https://bito.ai/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Amp"
+description: "Coding agent for the editor and terminal that works through multi-step tasks with tool use and subagents."
+source_url: "https://ampcode.com/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/ampcode.com.ico"
+markdown: "## Details\n\n- Runs on: CLI, IDE extension\n- Maker: Sourcegraph\n\n## Links\n\n- Website: <https://ampcode.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Zowie"
+description: "AI agent for e-commerce customer service that resolves orders and returns requests."
+source_url: "https://getzowie.com/"
+category: "Customer Support Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/getzowie.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Zowie\n\n## Links\n\n- Website: <https://getzowie.com/>\n"
+updated_at: "2026-12-07 17:26"

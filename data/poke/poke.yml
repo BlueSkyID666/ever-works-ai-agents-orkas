@@ -1,0 +1,9 @@
+name: "Poke"
+description: "Personal assistant reached through messaging that handles email, scheduling and reminders."
+source_url: "https://poke.com/"
+category: "Personal & Productivity Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/poke.com.ico"
+markdown: "## Details\n\n- Runs on: Mobile\n- Maker: The Interaction Company\n\n## Links\n\n- Website: <https://poke.com/>\n"
+updated_at: "2026-12-07 17:26"

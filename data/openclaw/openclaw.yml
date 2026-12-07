@@ -1,0 +1,10 @@
+name: "OpenClaw"
+description: "Open-source personal agent that runs on your machine, connects to messaging apps and carries out tasks on your behalf."
+source_url: "https://openclaw.ai/"
+category: "Open-Source Agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/openclaw.ai.ico"
+markdown: "## Details\n\n- Runs on: CLI, Desktop\n- Maker: OpenClaw\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openclaw.ai/>\n- Repository: <https://github.com/openclaw/openclaw>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

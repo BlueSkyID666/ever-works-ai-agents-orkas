@@ -1,0 +1,9 @@
+name: "OpenAI Deep Research"
+description: "Agent in ChatGPT that searches and reads many web sources and produces a cited report on a question."
+source_url: "https://openai.com/index/introducing-deep-research/"
+category: "Research Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: OpenAI\n\n## Links\n\n- Website: <https://openai.com/index/introducing-deep-research/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Skywork"
+description: "Agent workspace that does deep research and generates documents, slides and sheets."
+source_url: "https://skywork.ai/"
+category: "Research Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/skywork.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Skywork AI\n\n## Links\n\n- Website: <https://skywork.ai/>\n"
+updated_at: "2026-12-07 17:26"

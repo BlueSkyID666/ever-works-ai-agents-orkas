@@ -1,0 +1,10 @@
+name: "SAP Joule"
+description: "SAP's AI assistant and agents that carry out tasks across business applications."
+source_url: "https://www.sap.com/products/artificial-intelligence/ai-assistant.html"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sap.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: SAP\n\n## Links\n\n- Website: <https://www.sap.com/products/artificial-intelligence/ai-assistant.html>\n"
+updated_at: "2026-12-07 17:26"

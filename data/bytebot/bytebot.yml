@@ -1,0 +1,10 @@
+name: "Bytebot"
+description: "Self-hosted desktop agent that works in a containerized Linux desktop to complete tasks."
+source_url: "https://www.bytebot.ai/"
+category: "Browser & Computer-Use Agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bytebot.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Bytebot\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.bytebot.ai/>\n- Repository: <https://github.com/bytebot-ai/bytebot>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:26"

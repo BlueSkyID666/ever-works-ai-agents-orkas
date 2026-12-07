@@ -1,0 +1,9 @@
+name: "HubSpot Breeze"
+description: "HubSpot's AI agents for prospecting, customer support and content tasks inside its CRM."
+source_url: "https://www.hubspot.com/products/artificial-intelligence"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hubspot.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: HubSpot\n\n## Links\n\n- Website: <https://www.hubspot.com/products/artificial-intelligence>\n"
+updated_at: "2026-12-07 17:26"

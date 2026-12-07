@@ -1,0 +1,10 @@
+name: "OpenCode"
+description: "Open-source terminal coding agent with a TUI, supporting many model providers."
+source_url: "https://opencode.ai/"
+category: "Coding Agents"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/opencode.ai.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: opencode\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://opencode.ai/>\n- Repository: <https://github.com/sst/opencode>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

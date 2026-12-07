@@ -1,0 +1,10 @@
+name: "UiPath"
+description: "Automation platform combining RPA and AI agents to run business processes."
+source_url: "https://www.uipath.com/"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.uipath.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: UiPath\n\n## Links\n\n- Website: <https://www.uipath.com/>\n"
+updated_at: "2026-12-07 17:26"

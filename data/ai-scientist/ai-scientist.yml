@@ -1,0 +1,9 @@
+name: "AI Scientist"
+description: "Research system that generates ideas, runs experiments and writes a paper draft end to end."
+source_url: "https://sakana.ai/ai-scientist/"
+category: "Research Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/sakana.ai.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: Sakana AI\n\n## Links\n\n- Website: <https://sakana.ai/ai-scientist/>\n"
+updated_at: "2026-12-07 17:26"

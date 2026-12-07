@@ -1,0 +1,9 @@
+name: "SuperAGI"
+description: "AI sales agent that works around the clock to find and engage prospects."
+source_url: "https://superagi.com/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/superagi.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: SuperAGI\n\n## Links\n\n- Website: <https://superagi.com/>\n"
+updated_at: "2026-12-07 17:26"

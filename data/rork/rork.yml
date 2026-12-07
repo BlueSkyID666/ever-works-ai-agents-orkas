@@ -1,0 +1,9 @@
+name: "Rork"
+description: "Agent that generates mobile apps from prompts and previews them on a device."
+source_url: "https://rork.com/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/rork.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Rork\n\n## Links\n\n- Website: <https://rork.com/>\n"
+updated_at: "2026-12-07 17:26"

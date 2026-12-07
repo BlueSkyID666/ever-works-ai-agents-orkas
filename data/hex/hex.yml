@@ -1,0 +1,9 @@
+name: "Hex"
+description: "Collaborative analytics workspace with agents that write SQL and Python and build analyses."
+source_url: "https://hex.tech/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/hex.tech.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Hex\n\n## Links\n\n- Website: <https://hex.tech/>\n"
+updated_at: "2026-12-07 17:26"

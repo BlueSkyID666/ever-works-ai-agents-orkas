@@ -1,0 +1,9 @@
+name: "Genspark"
+description: "General-purpose agent workspace that researches, builds pages and slides, and makes calls on request."
+source_url: "https://www.genspark.ai/"
+category: "Personal & Productivity Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.genspark.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Genspark\n\n## Links\n\n- Website: <https://www.genspark.ai/>\n"
+updated_at: "2026-12-07 17:26"

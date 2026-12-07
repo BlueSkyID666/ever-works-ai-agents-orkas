@@ -1,0 +1,9 @@
+name: "Nooks"
+description: "AI sales platform with a virtual assistant that dials and researches accounts for sales reps."
+source_url: "https://www.nooks.ai/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nooks.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Nooks\n\n## Links\n\n- Website: <https://www.nooks.ai/>\n"
+updated_at: "2026-12-07 17:26"

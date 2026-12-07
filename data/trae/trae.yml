@@ -1,0 +1,10 @@
+name: "Trae"
+description: "AI IDE with a builder mode that plans and carries out multi-file development tasks."
+source_url: "https://www.trae.ai/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.trae.ai.ico"
+markdown: "## Details\n\n- Runs on: Desktop\n- Maker: ByteDance\n\n## Links\n\n- Website: <https://www.trae.ai/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Spara"
+description: "AI sales agent that qualifies inbound leads by chat and books meetings."
+source_url: "https://www.spara.com/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.spara.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Spara\n\n## Links\n\n- Website: <https://www.spara.com/>\n"
+updated_at: "2026-12-07 17:26"

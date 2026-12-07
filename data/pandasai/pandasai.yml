@@ -1,0 +1,10 @@
+name: "PandasAI"
+description: "Open-source project for asking questions of data in natural language, whose site now promotes an AI dashboard for business intelligence and reporting."
+source_url: "https://pandas-ai.com/"
+category: "Data & Analytics Agents"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/pandas-ai.com.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: Sinaptik\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pandas-ai.com/>\n- Repository: <https://github.com/sinaptik-ai/pandas-ai>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

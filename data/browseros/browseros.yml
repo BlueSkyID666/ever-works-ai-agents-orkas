@@ -1,0 +1,10 @@
+name: "BrowserOS"
+description: "Open-source browser for AI agents that work signed in as the user in their own tabs; compatible with Claude Code, Codex and MCP."
+source_url: "https://www.browseros.com/"
+category: "Browser & Computer-Use Agents"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.browseros.com.ico"
+markdown: "## Details\n\n- Runs on: Desktop\n- Maker: BrowserOS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.browseros.com/>\n- Repository: <https://github.com/browseros-ai/BrowserOS>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

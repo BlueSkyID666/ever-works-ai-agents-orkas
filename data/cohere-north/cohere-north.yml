@@ -1,0 +1,10 @@
+name: "Cohere North"
+description: "Secure AI workspace with agents that search company data and automate tasks."
+source_url: "https://cohere.com/north"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/cohere.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Cohere\n\n## Links\n\n- Website: <https://cohere.com/north>\n"
+updated_at: "2026-12-07 17:26"

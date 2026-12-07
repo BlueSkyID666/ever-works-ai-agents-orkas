@@ -1,0 +1,9 @@
+name: "JetBrains Junie"
+description: "Coding agent built into JetBrains IDEs that plans changes, edits code, runs tests and reports results."
+source_url: "https://www.jetbrains.com/junie/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetbrains.com.ico"
+markdown: "## Details\n\n- Runs on: IDE extension\n- Maker: JetBrains\n\n## Links\n\n- Website: <https://www.jetbrains.com/junie/>\n"
+updated_at: "2026-12-07 17:26"

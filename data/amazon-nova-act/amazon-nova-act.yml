@@ -1,0 +1,9 @@
+name: "Amazon Nova Act"
+description: "Amazon Nova Act builds agents that act in web browsers; it sits within Amazon's Nova site, which also offers foundation models for chat, text and code."
+source_url: "https://nova.amazon.com/act"
+category: "Browser & Computer-Use Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/nova.amazon.com.ico"
+markdown: "## Details\n\n- Runs on: API\n- Maker: Amazon\n\n## Links\n\n- Website: <https://nova.amazon.com/act>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Agent Laboratory"
+description: "Open-source framework where LLM agents carry out literature review, experiments and report writing."
+source_url: "https://agentlaboratory.github.io/"
+category: "Research Agents"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/agentlaboratory.github.io.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: Community\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://agentlaboratory.github.io/>\n- Repository: <https://github.com/SamuelSchmidgall/AgentLaboratory>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

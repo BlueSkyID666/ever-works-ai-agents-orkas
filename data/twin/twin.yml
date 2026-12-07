@@ -1,0 +1,9 @@
+name: "Twin"
+description: "Personal AI assistant that lives on WhatsApp and takes on everyday tasks for the user."
+source_url: "https://www.twin.so/"
+category: "Personal & Productivity Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.twin.so.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Twin\n\n## Links\n\n- Website: <https://www.twin.so/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "ChatGPT agent"
+description: "ChatGPT mode that uses a virtual computer with a browser and tools to complete multi-step tasks for the user."
+source_url: "https://openai.com/index/introducing-chatgpt-agent/"
+category: "Browser & Computer-Use Agents"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: OpenAI\n\n## Links\n\n- Website: <https://openai.com/index/introducing-chatgpt-agent/>\n"
+updated_at: "2026-12-07 17:26"

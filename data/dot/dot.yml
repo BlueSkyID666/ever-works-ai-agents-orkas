@@ -1,0 +1,9 @@
+name: "Dot"
+description: "AI data analyst that answers questions in Slack and Teams using a company's data."
+source_url: "https://www.getdot.ai/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getdot.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Dot\n\n## Links\n\n- Website: <https://www.getdot.ai/>\n"
+updated_at: "2026-12-07 17:26"

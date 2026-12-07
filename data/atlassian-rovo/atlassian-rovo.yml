@@ -1,0 +1,9 @@
+name: "Atlassian Rovo"
+description: "Search, chat and agents across Atlassian and connected tools for team knowledge and tasks."
+source_url: "https://www.atlassian.com/software/rovo"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.atlassian.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Atlassian\n\n## Links\n\n- Website: <https://www.atlassian.com/software/rovo>\n"
+updated_at: "2026-12-07 17:26"

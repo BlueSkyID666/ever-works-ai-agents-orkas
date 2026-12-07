@@ -1,0 +1,9 @@
+name: "Rows"
+description: "Spreadsheet with an AI analyst that cleans data, runs analyses and builds charts."
+source_url: "https://rows.com/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/rows.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Rows\n\n## Links\n\n- Website: <https://rows.com/>\n"
+updated_at: "2026-12-07 17:26"

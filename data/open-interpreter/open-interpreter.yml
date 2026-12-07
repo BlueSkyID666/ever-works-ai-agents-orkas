@@ -1,0 +1,10 @@
+name: "Open Interpreter"
+description: "Open-source coding agent designed for inexpensive and open-weight models."
+source_url: "https://www.openinterpreter.com/"
+category: "Open-Source Agents"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openinterpreter.com.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: Open Interpreter\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.openinterpreter.com/>\n- Repository: <https://github.com/openinterpreter/open-interpreter>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:26"

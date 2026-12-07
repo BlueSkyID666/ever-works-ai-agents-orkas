@@ -1,0 +1,10 @@
+name: "Factory"
+description: "Agent-native software development platform with Droids that handle coding, review, testing and incident tasks across IDE, CLI and web."
+source_url: "https://factory.com/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/factory.com.ico"
+markdown: "## Details\n\n- Runs on: CLI, IDE extension, Web app\n- Maker: Factory\n\n## Links\n\n- Website: <https://factory.com/>\n"
+updated_at: "2026-12-07 17:26"

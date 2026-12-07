@@ -1,0 +1,10 @@
+name: "Anomalo"
+description: "Data platform that uses AI agents to monitor, investigate and report on issues across an organization's data without code."
+source_url: "https://www.anomalo.com/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.anomalo.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Anomalo\n\n## Links\n\n- Website: <https://www.anomalo.com/>\n"
+updated_at: "2026-12-07 17:26"

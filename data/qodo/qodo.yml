@@ -1,0 +1,10 @@
+name: "Qodo"
+description: "AI code review platform that reviews pull requests with full codebase context and enforceable rules, and runs local reviews inside coding agents."
+source_url: "https://www.qodo.ai/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qodo.ai.ico"
+markdown: "## Details\n\n- Runs on: IDE extension, CLI\n- Maker: Qodo\n\n## Links\n\n- Website: <https://www.qodo.ai/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Cosine"
+description: "Company that trains AI models and specialized coding agents for regulated organizations that need to run them in secure environments."
+source_url: "https://cosine.sh/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/cosine.sh.ico"
+markdown: "## Details\n\n- Runs on: Web app, CLI\n- Maker: Cosine\n\n## Links\n\n- Website: <https://cosine.sh/>\n"
+updated_at: "2026-12-07 17:26"

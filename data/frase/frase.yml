@@ -1,0 +1,9 @@
+name: "Frase"
+description: "Content platform for search and AI-answer visibility that writes and optimizes articles meant to rank on Google and be cited by AI assistants."
+source_url: "https://www.frase.io/"
+category: "Marketing Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.frase.io.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Frase\n\n## Links\n\n- Website: <https://www.frase.io/>\n"
+updated_at: "2026-12-07 17:26"

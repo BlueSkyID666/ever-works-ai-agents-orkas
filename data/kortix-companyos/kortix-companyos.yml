@@ -1,0 +1,9 @@
+name: "Kortix CompanyOS"
+description: "Open-source operating system for a company's agents, skills, memory and connectors kept in one repository, usable with any model, self-hosted or in the cloud."
+source_url: "https://www.kortix.com/"
+category: "Open-Source Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kortix.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Kortix\n\n## Links\n\n- Website: <https://www.kortix.com/>\n"
+updated_at: "2026-12-07 17:26"

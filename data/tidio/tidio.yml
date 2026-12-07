@@ -1,0 +1,10 @@
+name: "Tidio"
+description: "Customer service platform with Lyro, an AI agent that answers and acts on chats."
+source_url: "https://www.tidio.com/"
+category: "Customer Support Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tidio.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Tidio\n\n## Links\n\n- Website: <https://www.tidio.com/>\n"
+updated_at: "2026-12-07 17:26"

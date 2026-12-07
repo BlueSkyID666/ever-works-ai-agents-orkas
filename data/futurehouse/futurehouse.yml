@@ -1,0 +1,9 @@
+name: "FutureHouse"
+description: "Research lab offering scientific agents for literature search, synthesis and chemistry tasks."
+source_url: "https://www.futurehouse.org/"
+category: "Research Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.futurehouse.org.ico"
+markdown: "## Details\n\n- Runs on: Web app, API\n- Maker: FutureHouse\n\n## Links\n\n- Website: <https://www.futurehouse.org/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Claude in Chrome"
+description: "Browser extension that lets Claude navigate sites, fill forms and complete tasks in the user's own Chrome."
+source_url: "https://claude.com/chrome"
+category: "Browser & Computer-Use Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/claude.com.ico"
+markdown: "## Details\n\n- Runs on: Browser extension\n- Maker: Anthropic\n\n## Links\n\n- Website: <https://claude.com/chrome>\n"
+updated_at: "2026-12-07 17:26"

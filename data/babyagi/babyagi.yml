@@ -1,0 +1,8 @@
+name: "BabyAGI"
+description: "Early open-source task-driven autonomous agent that creates and prioritizes tasks toward an objective."
+source_url: "https://github.com/yoheinakajima/babyagi"
+category: "Open-Source Agents"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: Community\n\n## Links\n\n- Website: <https://github.com/yoheinakajima/babyagi>\n"
+updated_at: "2026-12-07 17:26"

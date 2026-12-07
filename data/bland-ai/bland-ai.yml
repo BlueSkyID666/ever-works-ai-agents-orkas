@@ -1,0 +1,9 @@
+name: "Bland AI"
+description: "Platform for AI phone agents that make and answer calls for sales and support."
+source_url: "https://www.bland.ai/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bland.ai.ico"
+markdown: "## Details\n\n- Runs on: API\n- Maker: Bland AI\n\n## Links\n\n- Website: <https://www.bland.ai/>\n"
+updated_at: "2026-12-07 17:26"

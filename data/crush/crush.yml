@@ -1,0 +1,9 @@
+name: "Crush"
+description: "Terminal coding agent with a polished TUI, session handling and MCP support."
+source_url: "https://github.com/charmbracelet/crush"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Runs on: CLI\n- Maker: Charm\n\n## Links\n\n- Website: <https://github.com/charmbracelet/crush>\n"
+updated_at: "2026-12-07 17:26"

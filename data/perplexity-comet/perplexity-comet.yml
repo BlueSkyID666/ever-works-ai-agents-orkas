@@ -1,0 +1,9 @@
+name: "Perplexity Comet"
+description: "AI browser with an assistant that can read pages, search and carry out tasks across tabs."
+source_url: "https://www.perplexity.ai/comet"
+category: "Browser & Computer-Use Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.perplexity.ai.ico"
+markdown: "## Details\n\n- Runs on: Desktop\n- Maker: Perplexity AI\n\n## Links\n\n- Website: <https://www.perplexity.ai/comet>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Agent Zero"
+description: "Open-source general agent framework that uses the computer as a tool, running code and commands in a container."
+source_url: "https://www.agent-zero.ai/"
+category: "Open-Source Agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.agent-zero.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Agent Zero\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.agent-zero.ai/>\n- Repository: <https://github.com/agent0ai/agent-zero>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

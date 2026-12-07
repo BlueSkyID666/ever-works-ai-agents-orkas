@@ -1,0 +1,9 @@
+name: "Ellipsis"
+description: "Managed cloud agent platform that runs Claude Code agents defined as config files in a repository, handling feature work, bug fixes and production investigations."
+source_url: "https://www.ellipsis.dev/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ellipsis.dev.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Ellipsis\n\n## Links\n\n- Website: <https://www.ellipsis.dev/>\n"
+updated_at: "2026-12-07 17:26"

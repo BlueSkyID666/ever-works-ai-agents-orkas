@@ -1,0 +1,39 @@
+company_name: "Awesome AI Agents"
+content_table: true
+item_name: Item
+items_name: Items
+paging_mode: paging
+copyright_year: 2026
+name: "Awesome AI Agents"
+initial_prompt: "A curated directory of ready-to-use AI agents that carry out multi-step tasks: coding, research, browser and computer use, sales, marketing, support, data analysis and personal productivity. Categories: Coding Agents, Research Agents, Browser & Computer-Use Agents, Sales Agents, Marketing Agents, Customer Support Agents, Personal & Productivity Agents, Data & Analytics Agents, Workflow & Operations Agents, Open-Source Agents. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
+providers:
+  ai: openrouter
+  search: tavily
+  pipeline: agent-pipeline
+  contentExtractor: local-content-extractor
+website_repo: "ever-works/awesome-ai-agents-website"
+company_website: "https://ai-agents.ever.works"
+settings:
+  categories_enabled: true
+  companies_enabled: true
+  tags_enabled: true
+  collections_enabled: true
+  surveys_enabled: true
+  import_enabled: false
+  export_enabled: false
+  import_max_rows: 500
+  homepage:
+    hero_enabled: true
+    hero_badge_text: "AI Agents"
+    hero_title: "AI Agents That"
+    hero_title_gradient: "Get Work Done"
+    hero_description: "A curated directory of ready-to-use AI agents that carry out multi-step tasks: coding, research, browser and computer use, sales, marketing, support, data analysis and personal productivity."
+pagination:
+  type: standard
+  itemsPerPage: 12
+custom_menu:
+  header: []
+  footer: []
+version: 0.1.0
+activity_sync:
+  mode: pull

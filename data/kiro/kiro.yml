@@ -1,0 +1,9 @@
+name: "Kiro"
+description: "Agentic IDE that turns prompts into specs, tasks and code, with hooks that run agents on file events."
+source_url: "https://kiro.dev/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/kiro.dev.ico"
+markdown: "## Details\n\n- Runs on: Desktop\n- Maker: Amazon Web Services\n\n## Links\n\n- Website: <https://kiro.dev/>\n"
+updated_at: "2026-12-07 17:26"

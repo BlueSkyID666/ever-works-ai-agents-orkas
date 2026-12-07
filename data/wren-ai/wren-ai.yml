@@ -1,0 +1,9 @@
+name: "Wren AI"
+description: "Open-source text-to-SQL and BI agent that answers questions over a semantic layer."
+source_url: "https://getwren.ai/"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/getwren.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Canner\n\n## Links\n\n- Website: <https://getwren.ai/>\n"
+updated_at: "2026-12-07 17:26"

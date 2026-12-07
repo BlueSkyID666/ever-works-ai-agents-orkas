@@ -1,0 +1,10 @@
+name: "OpenAI Codex"
+description: "Coding agent that runs tasks in cloud sandboxes or locally from a CLI and IDE, writing features, fixing bugs and proposing pull requests."
+source_url: "https://openai.com/codex/"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Details\n\n- Runs on: CLI, IDE extension, Web app\n- Maker: OpenAI\n\n## Links\n\n- Website: <https://openai.com/codex/>\n"
+updated_at: "2026-12-07 17:26"

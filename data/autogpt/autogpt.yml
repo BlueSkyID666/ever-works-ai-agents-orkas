@@ -1,0 +1,9 @@
+name: "AutoGPT"
+description: "Platform for assembling AI specialists that handle content, sales, research and recurring jobs, coordinated by an assistant called Otto."
+source_url: "https://agpt.co/"
+category: "Open-Source Agents"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/agpt.co.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: Significant Gravitas\n\n## Links\n\n- Website: <https://agpt.co/>\n"
+updated_at: "2026-12-07 17:26"

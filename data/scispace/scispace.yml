@@ -1,0 +1,10 @@
+name: "SciSpace"
+description: "Research agent for finding, reading and summarizing papers, with literature review tools."
+source_url: "https://scispace.com/"
+category: "Research Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/scispace.com.ico"
+markdown: "## Details\n\n- Runs on: Web app\n- Maker: SciSpace\n\n## Links\n\n- Website: <https://scispace.com/>\n"
+updated_at: "2026-12-07 17:26"
